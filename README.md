@@ -1,17 +1,61 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" alt="Karan Kumar Soni: Cyber Security Student | Aspiring Full Stack Developer" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg"><img src="assets/about-dark.svg" alt="About Karan Kumar Soni" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" alt="Tech stack" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-dark.svg" alt="GitHub statistics" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg"><img src="assets/languages-dark.svg" alt="Languages used" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img src="assets/streak-dark.svg" alt="Contribution streak" width="100%"></picture>
+<img src="photo.png" alt="Karan Kumar Soni" width="220">
 
-<a href="https://github.com/karansoni11?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img src="assets/project-1-dark.svg" alt="SkillSwap" width="49%"></picture></a> <a href="https://github.com/karansoni11"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img src="assets/project-2-dark.svg" alt="Project 2" width="49%"></picture></a>
-<a href="https://github.com/karansoni11"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img src="assets/project-3-dark.svg" alt="Project 3" width="49%"></picture></a> <a href="https://github.com/karansoni11"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img src="assets/project-4-dark.svg" alt="Project 4" width="49%"></picture></a>
+# Karan Kumar Soni
 
-<a href="https://github.com/karansoni11"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social-github-light.svg"><img src="assets/social-github-dark.svg" alt="GitHub" width="31%"></picture></a> <a href="https://www.linkedin.com/in/karankumar-soni"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social-linkedin-light.svg"><img src="assets/social-linkedin-dark.svg" alt="LinkedIn" width="31%"></picture></a> <a href="mailto:sonikaran926388@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social-email-light.svg"><img src="assets/social-email-dark.svg" alt="Email" width="31%"></picture></a>
+**Cyber Security Student | Aspiring Full Stack Developer**
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" alt="git push: Building. Learning. Growing." width="100%"></picture>
+Building. Learning. Growing.
+
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+
+📍 Giridih, Jharkhand, India<br>
+🎓 B.Tech in Cyber Security, SISTec Gandhinagar, Bhopal
 
 </div>
+
+## 🟩 About Me
+
+Hi, I'm Karan, a B.Tech Cyber Security student passionate about programming, web development and emerging technologies. I enjoy building real-world projects and solving problems.
+
+**Currently focusing on:** DSA (C++), Frontend, Backend, Full Stack Development, AI & Machine Learning
+
+## 🟩 Tech Stack
+
+![C++](https://img.shields.io/badge/C++-006d32?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-006d32?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-006d32?style=flat-square&logo=typescript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-006d32?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-006d32?style=flat-square&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-006d32?style=flat-square&logo=react&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-006d32?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-006d32?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-006d32?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-006d32?style=flat-square&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-006d32?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-006d32?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-006d32?style=flat-square&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-006d32?style=flat-square&logo=mongoose&logoColor=white)
+![Git](https://img.shields.io/badge/Git-006d32?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-006d32?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-006d32?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-006d32?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-006d32?style=flat-square&logo=figma&logoColor=white)
+
+## 🟩 Featured Project
+
+### SkillSwap – Student Skill Exchange Platform
+
+A student-to-student learning platform to connect, share skills, teach each other and grow together.
+
+- User authentication and student profiles
+- Skill exchange and connection requests
+- Profile management
+- Real-time chat (planned)
+
+**Built with:** React.js, Node.js, Express.js, MongoDB
+
+## 🟩 Connect With Me
+
+[GitHub](https://github.com/karansoni11) • [LinkedIn](https://www.linkedin.com/in/karankumar-soni) • [Email](mailto:sonikaran926388@gmail.com)
